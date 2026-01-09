@@ -1,0 +1,275 @@
+/* General Body Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    direction: rtl; /* For Right-to-Left layout */
+}
+/* تفعيل التمرير السلس لجميع الروابط */
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* Sticky Header */
+.sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #007bff;
+    padding: 15px 0;
+}
+
+.sticky-header .navbar {
+    margin-bottom: 0;
+}
+
+.sticky-header .navbar-brand {
+    font-size: 1.8em;
+    color: #fff;
+    font-weight: bold;
+}
+
+.sticky-header .navbar-nav .nav-link {
+    color: #fff !important;
+    font-size: 1.1em;
+}
+
+.sticky-header .navbar-nav .nav-link:hover {
+    color: #ffcc00 !important;
+}
+
+/* Hero Section */
+#home {
+    background: #007bff;
+    color: white;
+    text-align: center;
+    padding: 80px 0;
+}
+
+#home h1 {
+    font-size: 3em;
+    font-weight: bold;
+}
+
+#home p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+#home .btn {
+    padding: 12px 30px;
+    font-size: 1.2em;
+    background-color: #ffcc00;
+    color: #007bff;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+#home .btn:hover {
+    background-color: #ffb300;
+    color: white;
+}
+
+/* Job Listings Section */
+#job-list {
+    background: #f9f9f9;
+    padding: 60px 0;
+}
+
+#job-list h2 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #007bff;
+    margin-bottom: 40px;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    color: #555;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.card .btn-primary {
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+
+.card .btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Resume Upload Section */
+#resume {
+    background-color: #f4f4f4;
+    padding: 60px 0;
+}
+
+#resume h2 {
+    font-size: 2.5em;
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+#resume p {
+    text-align: center;
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+#resume form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#resume .form-control {
+    width: 50%;
+    margin-bottom: 20px;
+}
+
+#resume .btn-primary {
+    padding: 12px 30px;
+    font-size: 1.2em;
+    background-color: #ffcc00;
+    color: #007bff;
+    border: none;
+    border-radius: 5px;
+}
+
+#resume .btn-primary:hover {
+    background-color: #ffb300;
+    color: white;
+}
+
+/* Contact Form Section */
+#contact {
+    padding: 60px 0;
+}
+
+#contact h2 {
+    font-size: 2.5em;
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+#contact form {
+    width: 50%;
+    margin: 0 auto;
+}
+
+#contact .form-group label {
+    font-size: 1.1em;
+    color: #333;
+}
+
+#contact .form-control {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+#contact .btn-primary {
+    padding: 12px 30px;
+    font-size: 1.2em;
+    background-color: #ffcc00;
+    color: #007bff;
+    border: none;
+    border-radius: 5px;
+}
+
+#contact .btn-primary:hover {
+    background-color: #ffb300;
+    color: white;
+}
+
+/* Footer Section */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    #home h1 {
+        font-size: 2.2em;
+    }
+
+    #job-list h2, #resume h2, #contact h2 {
+        font-size: 2em;
+    }
+
+    #resume form, #contact form {
+        width: 80%;
+    }
+
+    .card {
+        margin-bottom: 30px;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+
+    #home .btn {
+        font-size: 1em;
+        padding: 10px 20px;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    #home h1 {
+        font-size: 1.8em;
+    }
+
+    #home p {
+        font-size: 1em;
+    }
+
+    #job-list .card-title {
+        font-size: 1.3em;
+    }
+
+    #job-list .card-text {
+        font-size: 1em;
+    }
+
+    #resume .form-control {
+        width: 90%;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 0.9em;
+    }
+}
